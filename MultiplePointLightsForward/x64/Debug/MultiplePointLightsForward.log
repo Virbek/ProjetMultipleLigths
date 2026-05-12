@@ -1,0 +1,10 @@
+﻿  stdafx.cpp
+  GLShader.cpp
+  Framebuffer.cpp
+  Mesh.cpp
+  MultiplePointLightsForward.cpp
+C:\Users\evann\Documents\ESGI\opengl\ProjetMultipleLights\ProjetMultipleLigths\MultiplePointLightsForward\MultiplePointLightsForward.cpp(192,23): warning C4018: '<' : incompatibilité signed/unsigned
+  OpenGLcore.cpp
+  Texture.cpp
+  Génération de code en cours...
+  MultiplePointLightsForward.vcxproj -> C:\Users\evann\Documents\ESGI\opengl\ProjetMultipleLights\ProjetMultipleLigths\x64\Debug\MultiplePointLightsForward.exe
